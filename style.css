@@ -1,0 +1,11 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.section {
+    padding: 100px 0;
+}
+
+body {
+    padding-top: 70px;
+}
